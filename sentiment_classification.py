@@ -34,7 +34,7 @@ def main():
         combined_df["Label"]
         .astype(str)
         .str.strip()
-        .replace({"Neu/Neg": "Neg"})
+        .replace({"Neu/Neg": "Neg", "Nue": "Neu"})
     )
 
     print(f"Combined dataset shape: {combined_df.shape}")
